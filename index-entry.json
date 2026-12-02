@@ -1,0 +1,27 @@
+{
+    "id": "unlock_relics",
+    "type": "ui",
+    "name": "Unlock Relics",
+    "author": "J.C",
+    "version": "1",
+    "description": "Force all 30 Cursed-mode relics unlocked or locked in the Choose Relics screen, separate from Unlock Everything. Console: set unlock_relics 1 (unlock all) / set unlock_relics 0 (lock all). Does nothing until set; non-destructive.",
+    "image": "https://github.com/rubenfnsantos-dotcom/Kronos-Relics-Toggle/releases/download/v1/preview.png",
+    "files": [
+        {
+            "name": "mod.json",
+            "size": 343,
+            "hash": "",
+            "urls": [
+                "https://github.com/rubenfnsantos-dotcom/Kronos-Relics-Toggle/releases/download/v1/mod.json"
+            ]
+        },
+        {
+            "name": "lua/unlock_relics_post.lua",
+            "size": 6780,
+            "hash": "",
+            "urls": [
+                "https://github.com/rubenfnsantos-dotcom/Kronos-Relics-Toggle/releases/download/v1/unlock_relics_post.lua"
+            ]
+        }
+    ]
+}
